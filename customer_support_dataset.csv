@@ -1,0 +1,49 @@
+message,intent
+I forgot my password,login
+I cannot log into my account,login
+My password is incorrect,login
+I need to reset my password,login
+I cannot access my account,login
+My account is locked,login
+The sign in page is not working,login
+I am unable to sign in,login
+My payment was declined,billing
+I was charged twice,billing
+I need to update my payment method,billing
+Why did my bill increase,billing
+My credit card is not working,billing
+I need a refund,billing
+There is an incorrect charge,billing
+My subscription payment failed,billing
+My video keeps buffering,playback
+The movie is not loading,playback
+My screen is frozen,playback
+The video quality is poor,playback
+There is no sound,playback
+The application keeps crashing,playback
+The video stops playing,playback
+I am seeing a black screen,playback
+I want to cancel my subscription,cancellation
+How can I unsubscribe,cancellation
+Please cancel my membership,cancellation
+I want to stop my subscription,cancellation
+How do I end my membership,cancellation
+I no longer need this service,cancellation
+I want to discontinue my plan,cancellation
+Stop my automatic renewal,cancellation
+Hello,greeting
+Hi there,greeting
+Good morning,greeting
+Good afternoon,greeting
+Hey,greeting
+Good evening,greeting
+Hello support team,greeting
+Hi how are you,greeting
+I want to speak to a human,escalation
+Connect me with a supervisor,escalation
+I need a support agent,escalation
+Can I speak to a representative,escalation
+I want to escalate this issue,escalation
+Please connect me to a manager,escalation
+I need human assistance,escalation
+Let me talk to customer service,escalation
