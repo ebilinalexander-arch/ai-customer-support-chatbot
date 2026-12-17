@@ -1,4 +1,7 @@
 # AI Customer Support Assistant 🤖
+## Live Demo
+
+[Try my AI Customer Support Assistant](https://ebilin-ai-support.streamlit.app/)
 
 ## Project Overview
 
